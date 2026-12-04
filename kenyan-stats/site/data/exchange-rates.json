@@ -4,11 +4,11 @@
     "name": "Central Bank of Kenya",
     "url": "https://www.centralbank.go.ke/forex/"
   },
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "rates": {
-    "USD": 130.11,
-    "GBP": 169.64,
-    "EUR": 141.76
+    "USD": 130.16,
+    "GBP": 169.47,
+    "EUR": 141.3
   },
-  "fetched_at": "2026-12-03T05:26:18.398231+00:00"
+  "fetched_at": "2026-12-04T06:15:00.946328+00:00"
 }
